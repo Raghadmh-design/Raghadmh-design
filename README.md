@@ -11,8 +11,6 @@ I'm an Information Technology student at Imam Mohammad Ibn Saud Islamic Universi
 
 ## 💧 Graduation project: HydraSense
 
-![HydraSense, a wearable smart shirt](hydrasense.svg)
-
 **HydraSense** is a wearable smart shirt for estimating how much fluid the body loses during exercise. It brings wearable technology to an everyday fitness question: how much water did that workout cost me?
 
 ![Status: completed](https://img.shields.io/badge/Status-Completed-059669?style=flat-square)
