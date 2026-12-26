@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Raghad Hakami
 
-<!--
-**Raghadmh-design/Raghadmh-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Technology student at Imam Mohammad Ibn Saud Islamic University (IMAMU), based in Riyadh, Saudi Arabia. Expected graduation: 2027.
 
-Here are some ideas to get you started:
+Currently looking for a cooperative training (co-op) opportunity in IT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**Graduation project** (completed): wearable technology
+
+## Experience
+
+**Ejad Club, IMAMU** (2023–2024)
+Worked across the club's establishment and organization committee, its development committee, and its organization and events department.
+
+## Languages
+
+- Arabic (native)
+- English (expert)
