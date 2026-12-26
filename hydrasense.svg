@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="HydraSense, a wearable smart shirt">
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E7490"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+<linearGradient id="drop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A5F3FC"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#sea)"/>
+<circle cx="960" cy="150" r="125" fill="#FFFFFF" opacity="0.10"/>
+<path d="M915 66 L862 92 L836 146 L872 164 L886 144 V238 H1034 V144 L1048 164 L1084 146 L1058 92 L1005 66 C994 90 926 90 915 66 Z" fill="#FFFFFF"/>
+<path d="M960 118 C978 144 990 158 990 176 A30 30 0 0 1 930 176 C930 158 942 144 960 118 Z" fill="url(#drop)"/>
+<path d="M1112 176 C1121 189 1127 196 1127 205 A15 15 0 0 1 1097 205 C1097 196 1103 189 1112 176 Z" fill="url(#drop)"/>
+<path d="M806 186 C813 196 818 202 818 209 A12 12 0 0 1 794 209 C794 202 799 196 806 186 Z" fill="url(#drop)"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#FFFFFF">
+<text x="70" y="150" font-size="72" font-weight="700">HydraSense</text>
+<text x="73" y="202" font-size="30">A wearable smart shirt</text>
+</g>
+</svg>
