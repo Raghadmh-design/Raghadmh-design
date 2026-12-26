@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Raghad Hakami, Information Technology student">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B21B6"/><stop offset="0.5" stop-color="#DB2777"/><stop offset="1" stop-color="#FB923C"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<circle cx="1030" cy="90" r="150" fill="#FFFFFF" opacity="0.10"/>
+<circle cx="1110" cy="190" r="95" fill="#FDE68A" opacity="0.28"/>
+<circle cx="900" cy="60" r="38" fill="#FFFFFF" opacity="0.16"/>
+<path d="M0 262 C200 212 380 302 600 257 S1000 212 1200 262 V296 A24 24 0 0 1 1176 320 H24 A24 24 0 0 1 0 296 Z" fill="#FFFFFF" opacity="0.16"/>
+<path d="M0 284 C220 250 420 318 640 280 S1020 254 1200 286 V296 A24 24 0 0 1 1176 320 H24 A24 24 0 0 1 0 296 Z" fill="#FFFFFF" opacity="0.22"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#FFFFFF">
+<text x="70" y="140" font-size="76" font-weight="700">Raghad Hakami</text>
+<text x="73" y="193" font-size="32">Information Technology student</text>
+</g>
+</svg>
